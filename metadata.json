@@ -1,0 +1,6 @@
+{
+  "name": "Sayar Store - Premium Fashion & Clothing",
+  "description": "Premium clothing store website for Sayar Store in Haibargaon, Nagaon, Assam. Contemporary ethnic, casual, and formal fashion collections for Men, Women, and Kids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
