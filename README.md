@@ -111,14 +111,19 @@ npm install
 npm run dev
 ```
 
-### Production Build
+### Production Build & GitHub Pages
 ```bash
-# Compile and bundle static files
+# Compile and bundle static files into dist/
 npm run build
 
-# Preview production build locally
-npm run preview
+# The Vite config is configured with base: './' for seamless GitHub Pages subpath deployment.
 ```
+
+### 🌐 Deploying to GitHub Pages
+1. Push your repository to GitHub.
+2. Go to **Settings > Pages** in your GitHub repository.
+3. Under **Build and deployment > Source**, select **GitHub Actions** (or select the **Deploy to GitHub Pages** automated workflow included in `.github/workflows/deploy.yml`).
+4. Your site will automatically build and publish with relative asset paths.
 
 ---
 
