@@ -1,9 +1,9 @@
 import React from 'react';
-import { MapPin, Phone, ArrowUp, Sparkles, Heart, ShieldCheck, Instagram, Facebook, Twitter, Youtube, FileText } from 'lucide-react';
+import { MapPin, Phone, ArrowUp, Sparkles, ShieldCheck, Instagram, Facebook, Youtube } from 'lucide-react';
 import { useShop } from '../context/ShopContext';
 
 export const Footer: React.FC = () => {
-  const { scrollToSection, setFilters, setReadmeModalOpen } = useShop();
+  const { scrollToSection, setFilters } = useShop();
 
   const handleCategoryClick = (cat: string) => {
     setFilters((prev) => ({ ...prev, category: cat }));
@@ -111,15 +111,6 @@ export const Footer: React.FC = () => {
                   Customer Reviews (3.8★)
                 </button>
               </li>
-              <li>
-                <button
-                  onClick={() => setReadmeModalOpen(true)}
-                  className="inline-flex items-center gap-1.5 text-[#C5A059] hover:underline font-medium pt-1"
-                >
-                  <FileText className="w-3.5 h-3.5" />
-                  <span>README.md Docs</span>
-                </button>
-              </li>
             </ul>
           </div>
 
@@ -179,17 +170,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Copyright & Back to Top */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#7A7368]">
-          <div className="flex flex-wrap items-center gap-3 text-center sm:text-left">
-            <span>© 2026 Sayar Store. All rights reserved. Clothing store in Haibargaon, Nagaon, Assam 782001.</span>
-            <span className="hidden md:inline text-[#4A453E]">•</span>
-            <button
-              onClick={() => setReadmeModalOpen(true)}
-              className="text-[#C5A059] hover:underline flex items-center gap-1 cursor-pointer font-mono"
-            >
-              <FileText className="w-3 h-3" />
-              <span>README.md</span>
-            </button>
-          </div>
+          <p>© 2026 Sayar Store. All rights reserved. Clothing store in Haibargaon, Nagaon, Assam 782001.</p>
 
           <button
             onClick={scrollToTop}

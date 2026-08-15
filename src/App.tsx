@@ -17,7 +17,6 @@ import { WishlistDrawer } from './components/WishlistDrawer';
 import { SearchModal } from './components/SearchModal';
 import { QuickViewModal } from './components/QuickViewModal';
 import { CheckoutModal } from './components/CheckoutModal';
-import { ReadmeModal } from './components/ReadmeModal';
 import { Toast } from './components/Toast';
 
 export function App() {
@@ -67,7 +66,6 @@ export function App() {
         <SearchModal />
         <QuickViewModal />
         <CheckoutModal />
-        <ReadmeModal />
         <Toast />
       </div>
     </ShopProvider>

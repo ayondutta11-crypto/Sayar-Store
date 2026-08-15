@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Search, Heart, ShoppingBag, Menu, X, Phone, ArrowRight, MapPin, Sparkles, FileText } from 'lucide-react';
+import { Search, Heart, ShoppingBag, Menu, X, Phone, ArrowRight, MapPin, Sparkles } from 'lucide-react';
 import { useShop } from '../context/ShopContext';
 
 export const Navbar: React.FC = () => {
@@ -10,7 +10,6 @@ export const Navbar: React.FC = () => {
     setCartDrawerOpen,
     setWishlistDrawerOpen,
     setSearchModalOpen,
-    setReadmeModalOpen,
     scrollToSection,
     activeSection,
     setFilters
@@ -150,17 +149,6 @@ export const Navbar: React.FC = () => {
               <span>093955 03674</span>
             </a>
 
-            {/* In-App README / Docs Modal Trigger */}
-            <button
-              onClick={() => setReadmeModalOpen(true)}
-              className="hidden sm:flex items-center gap-1 px-2.5 py-1.5 rounded-full text-xs font-medium text-[#5C554B] hover:text-[#141414] hover:bg-[#EFE8DE] transition-colors cursor-pointer border border-transparent hover:border-[#D5CBC0]"
-              id="navbar-readme-btn"
-              title="View Project README.md"
-            >
-              <FileText className="w-3.5 h-3.5 text-[#C5A059]" />
-              <span>README.md</span>
-            </button>
-
             {/* Wishlist Button */}
             <button
               onClick={() => setWishlistDrawerOpen(true)}
@@ -264,21 +252,6 @@ export const Navbar: React.FC = () => {
                     <ArrowRight className="w-4 h-4 text-[#8C8377]" />
                   </button>
                 ))}
-                
-                <button
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    setReadmeModalOpen(true);
-                  }}
-                  className="w-full text-left py-2.5 px-3 rounded-lg text-sm font-semibold text-[#8C6D2B] bg-[#FAF4EB] hover:bg-[#F3ECE1] transition-colors flex items-center justify-between mt-2 border border-[#E8DFC8]"
-                  id="mobile-nav-readme"
-                >
-                  <span className="flex items-center gap-2">
-                    <FileText className="w-4 h-4 text-[#C5A059]" />
-                    <span>View README.md</span>
-                  </span>
-                  <ArrowRight className="w-4 h-4 text-[#8C6D2B]" />
-                </button>
               </div>
             </div>
 

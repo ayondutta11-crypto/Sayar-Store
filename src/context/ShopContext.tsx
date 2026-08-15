@@ -16,8 +16,6 @@ interface ShopContextType {
   setQuickViewProduct: (product: Product | null) => void;
   checkoutModalOpen: boolean;
   setCheckoutModalOpen: (open: boolean) => void;
-  readmeModalOpen: boolean;
-  setReadmeModalOpen: (open: boolean) => void;
   filters: FilterState;
   setFilters: React.Dispatch<React.SetStateAction<FilterState>>;
   resetFilters: () => void;
@@ -60,7 +58,6 @@ export const ShopProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [searchModalOpen, setSearchModalOpen] = useState(false);
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
   const [checkoutModalOpen, setCheckoutModalOpen] = useState(false);
-  const [readmeModalOpen, setReadmeModalOpen] = useState(false);
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
   const [toast, setToast] = useState<{ message: string; type: 'success' | 'info' | 'error' } | null>(null);
   const [couponCode, setCouponCode] = useState<string>('');
@@ -229,8 +226,6 @@ export const ShopProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setQuickViewProduct,
         checkoutModalOpen,
         setCheckoutModalOpen,
-        readmeModalOpen,
-        setReadmeModalOpen,
         filters,
         setFilters,
         resetFilters,
